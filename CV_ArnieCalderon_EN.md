@@ -45,7 +45,7 @@ Production 3D printing web platform featuring an e-commerce catalog, persistent 
 
 ### JR Transportes | Astro, TypeScript, Tailwind CSS, Technical SEO
 
-Corporate and booking website for an interprovincial transport company in Ayacucho, built with Astro static architecture for fast load speed, local SEO (JSON-LD/sitemap), and WhatsApp bookings. [jrtoursmorochucos.vercel.app](https://jrtoursmorochucos.vercel.app/).
+Corporate and booking website for an interprovincial transport company in Ayacucho, built with Astro static architecture for fast load speed, local SEO (JSON-LD/sitemap), and WhatsApp bookings. [jrtransportesmorochucos.com](https://jrtransportesmorochucos.com/).
 
 ### Sumaq Uywa | React, TypeScript, Node.js, Express, PostgreSQL
 

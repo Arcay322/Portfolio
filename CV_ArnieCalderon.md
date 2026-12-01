@@ -45,7 +45,7 @@ Plataforma web en producción para negocio de impresión 3D con catálogo e-comm
 
 ### JR Transportes | Astro, TypeScript, Tailwind CSS, SEO Técnico
 
-Sitio web corporativo y de reservas para empresa de transporte interprovincial en Ayacucho, con arquitectura estática orientada a velocidad, SEO local (JSON-LD/sitemap) y reservas vía WhatsApp. [jrtoursmorochucos.vercel.app](https://jrtoursmorochucos.vercel.app/).
+Sitio web corporativo y de reservas para empresa de transporte interprovincial en Ayacucho, con arquitectura estática orientada a velocidad, SEO local (JSON-LD/sitemap) y reservas vía WhatsApp. [jrtransportesmorochucos.com](https://jrtransportesmorochucos.com/).
 
 ### Sumaq Uywa | React, TypeScript, Node.js, Express, PostgreSQL
 
