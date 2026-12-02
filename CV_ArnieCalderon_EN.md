@@ -16,7 +16,7 @@ Full-Stack Developer experienced in enterprise web applications, API/ERP integra
 October 2024 – Present · Peru
 
 - Evolved a POS built for **INVERSIONES MAX PERU** into a multi-branch SaaS used by **three clients**, recording over **PEN 5.5 million in sales** in production.
-- Implemented real-time inventory, cash register management, split payments, reservations, orders, and operational reporting with **Next.js, TypeScript, and Firebase**.
+- Implemented real-time inventory, cash register management, split payments, reservations, orders, and operational reporting with **Next.js, TypeScript, and Firebase**, plus its Android POS mobile app (**React Native/Expo**, offline sync, and Bluetooth ESC/POS printing).
 - Built multi-tenant data isolation and role- and permission-based access control (RBAC) across separate businesses and branches.
 - Integrated **Venty**, an AI assistant powered by Firebase Genkit and Gemini/DeepSeek models, to query commercial metrics and propose actions subject to role permissions and user confirmation.
 
@@ -57,7 +57,7 @@ Event ticketing platform with a Django REST API, role-based access (admin, vendo
 
 ## TECHNICAL SKILLS
 
-**Frontend:** React, Next.js, Astro, TypeScript, JavaScript, HTML5/CSS3, Tailwind CSS, shadcn/ui.
+**Frontend & Mobile:** React, Next.js, Astro, TypeScript, JavaScript, HTML5/CSS3, Tailwind CSS, shadcn/ui, Kotlin, Jetpack Compose, React Native.
 
 **Backend and data:** Node.js, Express, Python, Django REST Framework, PostgreSQL, Firebase/Firestore, REST APIs. **Integrations:** SAP, XML, Sales Layer.
 

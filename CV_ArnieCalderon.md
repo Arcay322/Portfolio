@@ -16,7 +16,7 @@ Desarrollador Full-Stack con experiencia en aplicaciones web empresariales, inte
 Octubre 2024 – Actualidad · Perú
 
 - Evolucioné un POS desarrollado para **INVERSIONES MAX PERU** en un SaaS multisucursal utilizado por **tres clientes**, con más de **S/ 5,5 millones en ventas registradas** en producción.
-- Implementé gestión de inventario en tiempo real, caja, pagos mixtos, reservas, pedidos y reportes operativos con **Next.js, TypeScript y Firebase**.
+- Implementé gestión de inventario en tiempo real, caja, pagos mixtos, reservas, pedidos y reportes operativos con **Next.js, TypeScript y Firebase**, además de su app móvil POS para Android (**React Native/Expo**, sincronización offline e impresión Bluetooth ESC/POS).
 - Diseñé aislamiento de datos por cuenta (multi-tenant) y control de accesos basado en roles y permisos (RBAC) para múltiples negocios y sucursales.
 - Integré **Venty**, asistente de IA con Firebase Genkit y modelos Gemini/DeepSeek, para consultar métricas comerciales y proponer acciones sujetas a permisos y confirmación del usuario.
 
@@ -57,7 +57,7 @@ Plataforma de venta de entradas con API REST en Django, control de roles (admini
 
 ## HABILIDADES TÉCNICAS
 
-**Frontend:** React, Next.js, Astro, TypeScript, JavaScript, HTML5/CSS3, Tailwind CSS, shadcn/ui.
+**Frontend y Mobile:** React, Next.js, Astro, TypeScript, JavaScript, HTML5/CSS3, Tailwind CSS, shadcn/ui, Kotlin, Jetpack Compose, React Native.
 
 **Backend y datos:** Node.js, Express, Python, Django REST Framework, PostgreSQL, Firebase/Firestore, APIs REST. **Integraciones:** SAP, XML, Sales Layer.
 
