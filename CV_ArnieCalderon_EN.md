@@ -24,7 +24,7 @@ October 2024 – Present · Peru
 
 September 2025 – September 2026 · Remote, Spain
 
-- Developed the commercial web application with **React and Vite** (customers, catalog, cart, orders, and visits), adapting workflows from the Kotlin mobile app to the browser.
+- Developed the B2B commercial web platform with **React and Vite** for an omnichannel distributor covering **12,000+ points of sale** and global brands (customers, catalog, cart, orders, and visits), migrating workflows from the Kotlin mobile app over a shared **Python/Django** backend.
 - Implemented **SAP** order simulation and creation via corporate APIs, including XML payload generation, business validations, and ERP response and error handling.
 - Integrated the **Sales Layer** catalog with search, filtering, and pagination; built Excel product imports and multi-order workflows.
 - Built the sales visits module featuring calendars, routes, geolocation, dynamic forms, and customer-specific assortment rules.

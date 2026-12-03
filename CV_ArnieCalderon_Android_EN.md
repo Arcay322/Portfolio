@@ -25,7 +25,7 @@ October 2024 – Present · Peru
 
 September 2025 – September 2026 · Remote, Spain
 
-- Analyzed the architecture, business rules, and commercial workflows of the company's **native Kotlin Android application** to migrate them to the commercial web platform (**React + Vite**), sharing the same **Python/Django** backend and corporate APIs.
+- Analyzed the architecture, business rules, and commercial workflows of the **native Kotlin Android app** for an omnichannel B2B distributor covering **12,000+ points of sale** and global brands, migrating them to the web platform (**React + Vite**) over a shared **Python/Django** backend.
 - Implemented **SAP** order simulation and creation via REST APIs, XML payload generation, business validations, and structured ERP error handling.
 - Integrated the **Sales Layer** catalog (search, filtering, pagination), bulk Excel imports, and the sales visits module with calendar, routes, geolocation, and dynamic forms.
 - Optimized API consumption through batch requests and duplicate-call elimination; added automated tests for forms, visits, and SAP payloads in a shared team repository.

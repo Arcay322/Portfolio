@@ -25,7 +25,7 @@ Octubre 2024 – Actualidad · Perú
 
 Septiembre 2025 – Septiembre 2026 · Remoto, España
 
-- Analicé la arquitectura, reglas de negocio y flujos de la **aplicación móvil Android nativa en Kotlin** de la empresa para migrarlos al cliente web comercial (**React + Vite**), compartiendo el mismo backend en **Python/Django** y APIs corporativas.
+- Analicé la arquitectura, reglas de negocio y flujos de la **aplicación móvil Android nativa en Kotlin** de un distribuidor omnicanal B2B con **+12.000 puntos de venta** y marcas globales para migrarlos al cliente web comercial (**React + Vite**), compartiendo el backend **Python/Django**.
 - Implementé la simulación y creación de pedidos en **SAP** mediante APIs REST, generación de payloads XML, validaciones de negocio y manejo estructurado de respuestas y errores del ERP.
 - Integré el catálogo de **Sales Layer** (búsqueda, filtros y paginación), importación masiva desde Excel y el módulo de visitas comerciales con calendario, rutas, geolocalización y formularios dinámicos.
 - Optimicé el consumo de APIs mediante peticiones en lote y eliminación de llamadas duplicadas; añadí pruebas automatizadas de formularios, visitas y payloads SAP en repositorio compartido con el equipo.

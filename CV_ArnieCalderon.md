@@ -24,7 +24,7 @@ Octubre 2024 – Actualidad · Perú
 
 Septiembre 2025 – Septiembre 2026 · Remoto, España
 
-- Desarrollé la aplicación web comercial con **React y Vite** (clientes, catálogo, carrito, pedidos y visitas), adaptando al navegador los flujos de la aplicación móvil Kotlin.
+- Desarrollé la plataforma web comercial B2B con **React y Vite** para un distribuidor omnicanal con **+12.000 puntos de venta** y marcas globales (clientes, catálogo, carrito, pedidos y visitas), migrando al navegador los flujos de la app móvil Kotlin sobre backend **Python/Django**.
 - Implementé la simulación y creación de pedidos en **SAP** mediante APIs corporativas, generación de XML, validaciones de negocio y manejo de respuestas y errores del ERP.
 - Integré el catálogo de **Sales Layer** con búsqueda, filtros y paginación; desarrollé importación de productos desde Excel y flujos de pedidos múltiples.
 - Desarrollé el módulo de visitas comerciales con calendario, rutas, geolocalización, formularios dinámicos y reglas de surtido por cliente.
