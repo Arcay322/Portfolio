@@ -20,13 +20,6 @@ Octubre 2024 – Actualidad · Perú
 - Diseñé aislamiento de datos por cuenta (multi-tenant) y control de accesos basado en roles y permisos (RBAC) para múltiples negocios y sucursales.
 - Integré **Venty**, asistente de IA con Firebase Genkit y modelos Gemini/DeepSeek, para consultar métricas comerciales y proponer acciones sujetas a permisos y confirmación del usuario.
 
-### Proyectos Freelance — Modernización Web | Desarrollador Frontend
-
-Octubre 2026 – Noviembre 2026 · Remoto, Perú
-
-- Migré y modernicé dos sitios web de cliente desde prototipos iniciales a **Astro**, entregando interfaces responsivas con arquitectura estática orientada a rendimiento.
-- Optimicé el **SEO técnico** (estructura semántica, metadatos y carga) y guié al cliente en la configuración y puesta en marcha del despliegue en producción.
-
 ### IMPREX EUROPE S.L. | Desarrollador Frontend
 
 Septiembre 2025 – Septiembre 2026 · Remoto, España
@@ -36,6 +29,13 @@ Septiembre 2025 – Septiembre 2026 · Remoto, España
 - Integré el catálogo de **Sales Layer** con búsqueda, filtros y paginación; desarrollé importación de productos desde Excel y flujos de pedidos múltiples.
 - Desarrollé el módulo de visitas comerciales con calendario, rutas, geolocalización, formularios dinámicos y reglas de surtido por cliente.
 - Optimicé el consumo de APIs mediante peticiones en lote y eliminación de llamadas duplicadas; añadí pruebas de formularios, visitas y payloads SAP colaborando en un repositorio compartido con el equipo.
+
+### Proyectos Freelance — Modernización Web | Desarrollador Frontend
+
+Octubre 2026 – Noviembre 2026 · Remoto, Perú
+
+- Migré y modernicé dos sitios web de cliente desde prototipos iniciales a **Astro**, entregando interfaces responsivas con arquitectura estática orientada a rendimiento.
+- Optimicé el **SEO técnico** (estructura semántica, metadatos y carga) y guié al cliente en la configuración y puesta en marcha del despliegue en producción.
 
 ## PROYECTOS DESTACADOS
 
@@ -59,9 +59,9 @@ Plataforma de venta de entradas con API REST en Django, control de roles (admini
 
 **Frontend y Mobile:** React, Next.js, Astro, TypeScript, JavaScript, HTML5/CSS3, Tailwind CSS, shadcn/ui, Kotlin, Jetpack Compose, React Native.
 
-**Backend y datos:** Node.js, Express, Python, Django REST Framework, PostgreSQL, Firebase/Firestore, APIs REST. **Integraciones:** SAP, XML, Sales Layer.
+**Backend y datos:** Node.js, Express, Python, Django REST Framework, PostgreSQL (SQL), Firebase/Firestore (NoSQL), APIs REST. **Integraciones:** SAP, XML, Sales Layer.
 
-**Herramientas y pruebas:** Git, GitHub, Linux, Docker, Vercel, Postman, Vitest, Jest, React Testing Library, Playwright.
+**Herramientas, pruebas y metodologías:** Git, GitHub, CI/CD, Linux, Docker, Vercel, Postman, Vitest, Jest, React Testing Library, Playwright, Scrum/Agile.
 
 **IA aplicada:** Firebase Genkit, integración de LLMs (Gemini/DeepSeek) y asistentes con herramientas.
 

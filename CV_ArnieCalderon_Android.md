@@ -46,11 +46,11 @@ Sistema full-stack de gestión ganadera con API REST en Node.js/Express, modelo 
 
 ## HABILIDADES TÉCNICAS
 
-**Android y Mobile:** Kotlin, Jetpack Compose, Material 3, Android SDK, Room, KSP, Navigation Compose, WorkManager, React Native, Expo (Fabric/Hermes), escáner de cámara, impresión Bluetooth ESC/POS, sincronización offline-first.
+**Android y Mobile:** Kotlin, Jetpack Compose, Material 3, Android SDK, Coroutines/Flow, arquitectura MVVM, Room (SQLite/DAO), KSP, Navigation Compose, WorkManager, React Native, Expo (Fabric/Hermes), impresión Bluetooth ESC/POS, offline-first.
 
-**Backend, APIs y Datos:** Firebase/Firestore, Node.js, Express, Python, Django REST Framework, PostgreSQL, APIs REST, SAP/XML, Sales Layer.
+**Backend, APIs y Datos:** Firebase/Firestore (NoSQL), PostgreSQL (SQL), Node.js, Express, Python, Django REST Framework, APIs REST, SAP/XML, Sales Layer.
 
-**Web, Pruebas e IA:** React, Next.js, Astro, TypeScript, Git, GitHub, Linux, Docker, JUnit, Espresso, Vitest, Jest, Playwright, Firebase Genkit, LLMs (Gemini/DeepSeek) y agentes con herramientas.
+**Web, Pruebas e IA:** React, Next.js, TypeScript, Git, GitHub, CI/CD, Linux, Docker, Scrum/Agile, JUnit, Espresso, Vitest, Playwright, Firebase Genkit, LLMs (Gemini/DeepSeek) y agentes con herramientas.
 
 ## EDUCACIÓN E IDIOMAS
 

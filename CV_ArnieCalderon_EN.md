@@ -20,13 +20,6 @@ October 2024 – Present · Peru
 - Built multi-tenant data isolation and role- and permission-based access control (RBAC) across separate businesses and branches.
 - Integrated **Venty**, an AI assistant powered by Firebase Genkit and Gemini/DeepSeek models, to query commercial metrics and propose actions subject to role permissions and user confirmation.
 
-### Freelance Projects — Web Modernization | Frontend Developer
-
-October 2026 – November 2026 · Remote, Peru
-
-- Migrated and modernized two client websites from initial prototypes to **Astro**, delivering responsive interfaces with a performance-focused static architecture.
-- Optimized **technical SEO** (semantic structure, metadata, and load performance) and guided the client through production deployment setup.
-
 ### IMPREX EUROPE S.L. | Frontend Developer
 
 September 2025 – September 2026 · Remote, Spain
@@ -36,6 +29,13 @@ September 2025 – September 2026 · Remote, Spain
 - Integrated the **Sales Layer** catalog with search, filtering, and pagination; built Excel product imports and multi-order workflows.
 - Built the sales visits module featuring calendars, routes, geolocation, dynamic forms, and customer-specific assortment rules.
 - Optimized API consumption through batch requests and duplicate-call elimination; added tests for forms, visits, and SAP payloads while collaborating in a shared team repository.
+
+### Freelance Projects — Web Modernization | Frontend Developer
+
+October 2026 – November 2026 · Remote, Peru
+
+- Migrated and modernized two client websites from initial prototypes to **Astro**, delivering responsive interfaces with a performance-focused static architecture.
+- Optimized **technical SEO** (semantic structure, metadata, and load performance) and guided the client through production deployment setup.
 
 ## SELECTED PROJECTS
 
@@ -59,9 +59,9 @@ Event ticketing platform with a Django REST API, role-based access (admin, vendo
 
 **Frontend & Mobile:** React, Next.js, Astro, TypeScript, JavaScript, HTML5/CSS3, Tailwind CSS, shadcn/ui, Kotlin, Jetpack Compose, React Native.
 
-**Backend and data:** Node.js, Express, Python, Django REST Framework, PostgreSQL, Firebase/Firestore, REST APIs. **Integrations:** SAP, XML, Sales Layer.
+**Backend and data:** Node.js, Express, Python, Django REST Framework, PostgreSQL (SQL), Firebase/Firestore (NoSQL), REST APIs. **Integrations:** SAP, XML, Sales Layer.
 
-**Tools and testing:** Git, GitHub, Linux, Docker, Vercel, Postman, Vitest, Jest, React Testing Library, Playwright.
+**Tools, testing, and methodologies:** Git, GitHub, CI/CD, Linux, Docker, Vercel, Postman, Vitest, Jest, React Testing Library, Playwright, Scrum/Agile.
 
 **Applied AI:** Firebase Genkit, LLM integration (Gemini/DeepSeek), and tool-enabled assistants.
 

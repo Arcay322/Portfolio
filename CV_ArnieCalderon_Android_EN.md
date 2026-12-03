@@ -46,11 +46,11 @@ Full-stack livestock management system with a Node.js/Express REST API, relation
 
 ## TECHNICAL SKILLS
 
-**Android & Mobile:** Kotlin, Jetpack Compose, Material 3, Android SDK, Room, KSP, Navigation Compose, WorkManager, React Native, Expo (Fabric/Hermes), hardware barcode scanning, Bluetooth ESC/POS printing, offline-first sync.
+**Android & Mobile:** Kotlin, Jetpack Compose, Material 3, Android SDK, Coroutines/Flow, MVVM architecture, Room (SQLite/DAO), KSP, Navigation Compose, WorkManager, React Native, Expo (Fabric/Hermes), Bluetooth ESC/POS printing, offline-first.
 
-**Backend, APIs & Data:** Firebase/Firestore, Node.js, Express, Python, Django REST Framework, PostgreSQL, REST APIs, SAP/XML, Sales Layer.
+**Backend, APIs & Data:** Firebase/Firestore (NoSQL), PostgreSQL (SQL), Node.js, Express, Python, Django REST Framework, REST APIs, SAP/XML, Sales Layer.
 
-**Web, Testing & AI:** React, Next.js, Astro, TypeScript, Git, GitHub, Linux, Docker, JUnit, Espresso, Vitest, Jest, Playwright, Firebase Genkit, LLMs (Gemini/DeepSeek), and tool-using agents.
+**Web, Testing & AI:** React, Next.js, TypeScript, Git, GitHub, CI/CD, Linux, Docker, Scrum/Agile, JUnit, Espresso, Vitest, Playwright, Firebase Genkit, LLMs (Gemini/DeepSeek), and tool-using agents.
 
 ## EDUCATION AND LANGUAGES
 
